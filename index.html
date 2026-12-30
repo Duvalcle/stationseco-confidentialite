@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Règles de confidentialité de StationsEco</title>
+<style>
+:root{color-scheme:light dark;--fond:#FFF9F3;--encre:#24161F;--doux:#5E4A54;--prune:#6B2459;--trait:#E0D0D5}
+@media (prefers-color-scheme:dark){:root{--fond:#1A1116;--encre:#F2E5EA;--doux:#D6C3CB;--prune:#F2A9D0;--trait:#4A3A42}}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.6 Roboto,system-ui,sans-serif}
+main{max-width:68ch;margin:auto;padding:40px 20px 72px}
+header{display:flex;gap:18px;align-items:center;margin-bottom:28px}
+header svg{width:64px;flex:none}
+h1{font-size:28px;line-height:1.2;margin:0}
+h2{font-size:20px;margin:36px 0 8px;color:var(--prune)}
+p,ul{margin:0 0 12px}
+ul{padding-left:22px}
+li{margin-bottom:8px}
+a{color:var(--prune)}
+.date{color:var(--doux);margin:4px 0 0}
+.tableau{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--trait)}
+@media (max-width:480px){table{font-size:14px}th,td{padding-right:8px;overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" aria-hidden="true"><rect x="18" y="18" width="72" height="72" rx="18" fill="#6B2459"/><g transform="translate(54 54) scale(.82) translate(-53.5 -52)"><path fill="none" stroke="#FFF9F3" stroke-width="9" stroke-linecap="round" d="M24,72C44,72 74,58 74,40A16,16 0 0,0 42,38C38,54 42,79 60,79C70,79 78,74 83,67"/><circle cx="58" cy="40" r="6.5" fill="#FFC53D"/></g></svg>
+<div>
+<h1>Règles de confidentialité de StationsEco</h1>
+<p class="date">En vigueur depuis le 30 décembre 2026</p>
+</div>
+</header>
+
+<p>StationsEco est une application Android et Android Auto éditée par Clément Duval. Elle classe les stations-service selon le coût réel du plein, détour compris.</p>
+<p><strong>En résumé :</strong> pas de compte, pas de publicité, pas de suivi. Votre position sert à trouver les stations. Elle est transmise aux services qui fournissent les prix et les itinéraires, jamais à l'éditeur.</p>
+
+<h2>Données utilisées</h2>
+<ul>
+<li><strong>Votre position</strong>, précise ou approximative selon votre choix, si vous l'autorisez. Elle est utilisée seulement quand l'application est ouverte sur le téléphone ou dans la voiture. L'historique de vos positions n'est pas enregistré.</li>
+<li><strong>Les adresses</strong> que vous recherchez, et celles que vous choisissez comme départ, arrivée ou favori.</li>
+<li><strong>Vos réglages</strong> : véhicules, carburant, consommation, autonomie et préférences de recherche.</li>
+</ul>
+
+<h2>Données transmises</h2>
+<p>Pour fonctionner, l'application interroge directement ces services. Comme pour tout site internet, chacun reçoit aussi votre adresse IP.</p>
+<div class="tableau">
+<table>
+<tr><th>Service</th><th>Données transmises</th><th>Utilité</th></tr>
+<tr><td>data.economie.gouv.fr (ministère de l'Économie)</td><td>Point de départ et rayon de recherche, ou points le long du trajet</td><td>Prix des carburants</td></tr>
+<tr><td>Géoplateforme (IGN)</td><td>Départ, arrivée et stations étudiées ; texte des adresses recherchées et position actuelle</td><td>Itinéraires et recherche d'adresse</td></tr>
+<tr><td>Bison Futé</td><td>Régions traversées par le trajet, sans votre position</td><td>Trafic</td></tr>
+<tr><td>OpenFreeMap</td><td>Zone de la carte affichée</td><td>Fond de carte</td></tr>
+</table>
+</div>
+<p>Ces services appliquent leurs propres règles de confidentialité et de conservation. Vos réglages et votre liste de favoris ne leur sont pas transmis.</p>
+<p>Si vous touchez « Maps », « Waze », « Y aller » ou le bouton de partage, les informations utiles, comme la station et le trajet, sont transmises à l'application que vous ouvrez.</p>
+<p>L'éditeur ne vend aucune donnée et n'en utilise aucune à des fins publicitaires. Google Play peut lui fournir des statistiques et des rapports d'erreur, selon les réglages de votre téléphone.</p>
+
+<h2>Conservation et suppression</h2>
+<p>Vos favoris, véhicules et réglages sont enregistrés sur votre téléphone. Si la sauvegarde Android est activée, Google peut en conserver une copie dans votre compte Google.</p>
+<ul>
+<li>Vous pouvez supprimer un favori ou un véhicule dans l'application.</li>
+<li>Pour tout effacer, videz les données de StationsEco dans les paramètres d'Android, ou désinstallez l'application.</li>
+<li>La copie de sauvegarde se gère dans les paramètres de votre compte Google.</li>
+</ul>
+<p>L'éditeur ne reçoit ni ne conserve ces données. Il n'a donc rien à supprimer de son côté.</p>
+
+<h2>Sécurité</h2>
+<p>Les échanges avec ces services sont chiffrés (HTTPS). Les données enregistrées restent dans l'espace d'Android réservé à l'application.</p>
+
+<h2>Vos choix</h2>
+<p>Vous pouvez refuser la localisation ou la retirer à tout moment dans les paramètres d'Android. Sur le téléphone, vous pouvez alors saisir une adresse de départ.</p>
+
+<h2>Contact</h2>
+<p>Pour toute question sur vos données : <a href="mailto:clementduvallapp@gmail.com">clementduvallapp@gmail.com</a>.</p>
+
+<h2>Modifications</h2>
+<p>Si ces règles changent, la nouvelle version sera publiée sur cette page avec sa date.</p>
+</main>
+</body>
+</html>
